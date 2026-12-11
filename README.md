@@ -1,0 +1,1 @@
+This was a raspberry pi lab where we had to code two programs: one to randomly display 4 numbers on a 7-segment display, and the other to rig the odds of winning that spin in your favor. And if you did win, a light would blink on and off for a few seconds to signify your victory.
